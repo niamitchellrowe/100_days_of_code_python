@@ -1,3 +1,5 @@
 # 100_days_of_code
-100 python projects
+
+This repo contains 100 python projects. 
+I upload a python project each day ranging from beginner to advanced projects.
 

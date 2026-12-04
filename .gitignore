@@ -1,19 +1,8 @@
 
 
-# Unignore a single project when ready
-#!day_1_band_name_generator
-#!day_2_tip_calculator
-#!day_3_treasure_island_game
-#!day_4_rock_paper_scissors
-#!day_5_password_generator
-#!day_6_reeborgs_world_hurdles
-#!day_7_hangman
-#!day_8_caesar_cipher
-
 
 .idea
-day_4_rock_paper_scissors
 day_5_password_generator
 day_6_reeborgs_world_hurdles
 day_7_hangman
-day_8_caesar_cipher.idea
+day_8_caesar_cipher
